@@ -37,3 +37,10 @@ python fusion_excel.py
 
 ### Preview window:
 ![Preview](assets/Screenshot2.png)
+
+---
+
+## Author 
+
+Developed by **Doufu (DubuV2)** - 2025
+Built using **Python** and **Streamlit**
