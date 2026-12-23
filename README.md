@@ -1,3 +1,11 @@
+<div align="center">
+
+  <img src="https://img.shields.io/badge/PROJECT-LEARNING%20PURPOSE-blueviolet?style=for-the-badge&logo=github" />
+
+  <p><i>This project was built for educational purposes as part of my journey to learn Python development.</i></p>
+
+</div>
+
 # Fusion Excel Tool
 > A lightweight tool to merge multiple CSV and Excel files into a single output.
 
